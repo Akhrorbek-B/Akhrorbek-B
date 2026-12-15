@@ -30,8 +30,6 @@ My work sits where **cybersecurity, data science and software development** meet
 |---|---|---|
 | [Kriptolab](https://github.com/Akhrorbek-B/Kriptolab) | Interactive way to learn the basics of cryptography and cipher types | JavaScript |
 | Mentor AI | AI homework checking and student ranking for teachers (Android) | Android, LLM API |
-| AZIZ_BOOKS | Full-stack platform for a bookstore: reservations, admin panel, 4 languages | Node.js, Express |
-| FADE | Booking and management platform for barbershops | HTML, CSS, JS |
 
 ### 🌍 Languages
 Uzbek (native) · Russian · English · Turkish (intermediate)
