@@ -1,40 +1,41 @@
-# Hi, I'm Akhrorbek Bahodirov 👋
+# Akhrorbek Bahodirov
 
-**Information Security student @ Tashkent State University of Economics** · Competitive programmer · Building practical software for Uzbekistan
+Information Security student at Tashkent State University of Economics (2024–2028). I work where security, data and software engineering meet, and I build tools for people in Uzbekistan.
 
-My work sits where **cybersecurity, data science and software development** meet. I enjoy hard algorithmic problems, applied cryptography, and shipping tools that real people use.
+[LinkedIn](https://www.linkedin.com/in/akhrorbek-bahodirov-1b005b408) · [Telegram](https://t.me/Axrorbek_B) · [Email](mailto:axrorbekbahodirov5@gmail.com)
 
----
+## Featured projects
 
-### 🔭 Currently
-- 📱 Building **Mentor AI**, an Android app that checks students' handwritten homework with AI and gives teachers analytics
-- 🔐 Studying offensive security and pentesting (Kali Linux)
-- 📊 Learning data science and machine learning, aiming to train my own models for education
+### [KriptoLab](https://github.com/Akhrorbek-B/Kriptolab)
+Interactive cryptography course in Uzbek: 30 lessons, cipher simulators and 32 CTF challenges. AES-128 and SHA-256 are verified against reference implementations.<br>
+`React` `Vite` `Tailwind CSS` `FastAPI`
 
-### 🏆 Highlights
-- **ICPC Uzbekistan 2026**: team *TSUE_N1*, advanced to the quarterfinal (top 86 of ~200 teams) and placed 30th
-- Strong background in mathematics and physics
+### [IBcorporation IAM Lab](https://github.com/Akhrorbek-B/IB-corporetion)
+Real-time classroom simulator for DAC, MAC, RBAC and ABAC access control. Students join by QR code and every decision appears on a live monitor, with a hash-chained audit log and 46 policy tests.<br>
+`Node.js` `Socket.IO`
 
-### 🛠 Tech stack
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+### [Mentor AI](https://github.com/Akhrorbek-B/MAI) · Co-founder
+AI homework checking for teachers: students photograph their notebooks, the app grades the work and gives teachers analytics. Built with a small team and published on Google Play.<br>
+`Flutter` `FastAPI` `PostgreSQL`
 
-### 📂 Selected projects
-| Project | What it does | Stack |
-|---|---|---|
-| [Kriptolab](https://github.com/Akhrorbek-B/Kriptolab) | Interactive way to learn the basics of cryptography and cipher types | JavaScript |
-| Mentor AI | AI homework checking and student ranking for teachers (Android) | Android, LLM API |
+### [Toshkent–Andijon Hamroh Bot](https://github.com/Akhrorbek-B/toshkent_andijon_bot)
+Telegram bot connecting drivers and passengers between Tashkent and Andijan, with ride posting, seat booking, auto-archiving and rate limiting.<br>
+`Python` `aiogram` `SQLite`
 
-### 🌍 Languages
-Uzbek (native) · Russian · English · Turkish (intermediate)
+**Also building:** Tilbilgich, an AI language-learning app for children (Kotlin, private repository).
 
-### 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhrorbek-bahodirov-1b005b408)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:axrorbekbahodirov5@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Axrorbek_000)
+## Competitive programming
+
+**ICPC Uzbekistan 2026**, team TSUE_N1: reached the quarterfinal (86 of about 200 teams) and placed 30th.
+
+## Skills
+
+- **Languages:** C++, Python, SQL, JavaScript, Kotlin
+- **Backend:** FastAPI, Node.js, aiogram, PostgreSQL, SQLite
+- **Security:** Kali Linux, applied cryptography, access control models
+
+## Currently learning
+
+Offensive security and machine learning, with the goal of training my own models for education.
+
+**Spoken languages:** Uzbek (native), Russian, English, Turkish (intermediate)
